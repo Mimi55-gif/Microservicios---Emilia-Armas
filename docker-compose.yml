@@ -1,0 +1,35 @@
+services:
+  users-api:
+    build: ./users-api
+    ports:
+      - "8000:8000"
+    volumes:
+      - users_data:/data
+
+  auth-api:
+    build: ./auth-api
+    ports:
+      - "8001:8001"
+    volumes:
+      - auth_data:/data
+
+  orders-api:
+    build: ./orders-api
+    ports:
+      - "8002:8002"
+    volumes:
+      - orders_data:/data
+
+  products-api:
+    build: ./products-api
+    ports:
+      - "8003:8003"
+    volumes:
+      - products_data:/data
+
+# Un volumen por servicio: cada API guarda su .db en el suyo
+volumes:
+  users_data:
+  auth_data:
+  orders_data:
+  products_data:
