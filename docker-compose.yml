@@ -1,6 +1,8 @@
 services:
   users-api:
     build: ./users-api
+    environment:
+      DB_MODE: sqlite
     ports:
       - "8000:8000"
     volumes:
@@ -8,6 +10,8 @@ services:
 
   auth-api:
     build: ./auth-api
+    environment:
+      DB_MODE: sqlite
     ports:
       - "8001:8001"
     volumes:
@@ -15,6 +19,8 @@ services:
 
   orders-api:
     build: ./orders-api
+    environment:
+      DB_MODE: sqlite
     ports:
       - "8002:8002"
     volumes:
@@ -22,6 +28,8 @@ services:
 
   products-api:
     build: ./products-api
+    environment:
+      DB_MODE: sqlite
     ports:
       - "8003:8003"
     volumes:

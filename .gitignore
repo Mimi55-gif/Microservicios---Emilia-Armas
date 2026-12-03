@@ -1,2 +1,9 @@
 node_modules/
 *.db
+.env
+*.tfstate
+*.tfstate.*
+.terraform/
+terraform.tfvars
+terraform.tfvars.json
+crash.log
